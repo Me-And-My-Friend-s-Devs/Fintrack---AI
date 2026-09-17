@@ -18,6 +18,7 @@ ENV/
 .venv
 env.bak/
 venv.bak/
+myvenv/
 
 # ─── Database (YOUR PERSONAL FINANCIAL DATA) ──────────────────────────
 *.db
